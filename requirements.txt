@@ -1,0 +1,9 @@
+# Dependencias del reto práctico (Parte 2)
+#
+# El script usa pandas + pyarrow como ruta principal para escribir Parquet.
+# Si pyarrow no está disponible en el entorno (por ejemplo, sin acceso a
+# internet para instalar wheels), el script cae automáticamente a un writer
+# Parquet interno en Python puro (src/pyparquet_min.py, sin dependencias),
+# por lo que el pipeline nunca falla por falta de pyarrow.
+pandas>=2.0
+pyarrow>=14.0
